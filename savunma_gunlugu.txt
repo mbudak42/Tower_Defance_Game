@@ -1,0 +1,6 @@
+Simülasyon Başladı. Tema: 'Fantastik Kule Savunması'.
+Dalga 1 Başladı. Gelen Düşman Sayısı: 4
+Düşman Goblin-101 ağa sızdı.
+Düşman Goblin-102 ağa sızdı.
+Düşman Sovalye-103 ağa sızdı.
+Düşman Ejderha-104 ağa sızdı.
